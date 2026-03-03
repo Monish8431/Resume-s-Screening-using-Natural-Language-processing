@@ -1,0 +1,8 @@
+We are hiring an NLP Engineer with strong Python, FastAPI, spaCy, and scikit-learn experience.
+
+Requirements:
+- Build REST APIs for ML services
+- Work with NLP pipelines, tokenization, lemmatization, and NER
+- Experience with SQL and cloud deployment
+- Knowledge of Docker, Git, and Linux
+- Strong communication and collaboration skills

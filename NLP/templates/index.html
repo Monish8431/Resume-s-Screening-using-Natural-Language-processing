@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2>Upload Job Description and Resumes</h2>
+  <form action="/screen" method="post" enctype="multipart/form-data">
+    <label for="job_description">Job Description</label>
+    <textarea id="job_description" name="job_description" rows="12" required placeholder="Paste the JD here..."></textarea>
+
+    <label for="resumes">Resumes (PDF / DOCX, multiple allowed)</label>
+    <input id="resumes" type="file" name="resumes" accept=".pdf,.docx" multiple required />
+
+    <button type="submit">Screen Resumes</button>
+  </form>
+</section>
+
+<section class="card">
+  <h3>Try with sample data</h3>
+  <p>Use files inside <code>sample_data</code> for quick testing.</p>
+</section>
+{% endblock %}

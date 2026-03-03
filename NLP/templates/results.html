@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <div class="row">
+    <h2>Ranked Candidates</h2>
+  </div>
+  <p class="muted">Sorted by match percentage (highest first)</p>
+</section>
+
+{% for r in results %}
+<section class="card">
+  <div class="row">
+    <h3>#{{ r.rank }} - {{ r.resume_id }} ({{ r.filename }})</h3>
+    <span class="chip">{{ r.predicted_fit_label }}</span>
+  </div>
+  <p><strong>Resume ID:</strong> {{ r.resume_id }}</p>
+  <p><strong>Match %:</strong> {{ r.match_percentage }}%</p>
+  <p><strong>Fit Probability:</strong> {{ r.fit_probability }}%</p>
+  <p><strong>Similarity Score:</strong> {{ r.similarity_score }}</p>
+  <p><strong>Extracted Skills:</strong> {{ r.skills | join(", ") if r.skills else "None" }}</p>
+  <p><strong>Matched Keywords:</strong> {{ r.matched_keywords | join(", ") if r.matched_keywords else "None" }}</p>
+  <details>
+    <summary>Preview (keywords highlighted)</summary>
+    <p class="preview">{{ r.preview_html | safe }}</p>
+  </details>
+</section>
+{% endfor %}
+
+<section>
+  <a href="/">Screen another batch</a>
+</section>
+{% endblock %}

@@ -1,0 +1,12 @@
+Arun Mehta
+Email: arun@example.com
+
+Summary:
+Machine learning engineer with focus on NLP and recommendation systems.
+
+Skills:
+Python, NLP, spaCy, scikit-learn, PyTorch, SQL, Docker, Kubernetes, GCP
+
+Experience:
+- Implemented entity extraction and text classification pipelines.
+- Deployed model APIs with Docker and Kubernetes.

@@ -1,0 +1,12 @@
+Priya Nair
+Email: priya@example.com
+
+Summary:
+Frontend engineer transitioning to data science.
+
+Skills:
+JavaScript, React, HTML, CSS, Node.js, MongoDB, basic Python
+
+Experience:
+- Created web dashboards and UI components.
+- Built small analytics tools using pandas.

@@ -1,0 +1,12 @@
+John Carter
+Email: john@example.com
+
+Summary:
+Python developer with 4 years of experience building ML APIs using FastAPI and Flask.
+
+Skills:
+Python, FastAPI, spaCy, scikit-learn, SQL, Docker, Git, Linux, AWS
+
+Experience:
+- Built resume parser with NLP preprocessing and skill extraction.
+- Developed REST APIs for model serving in production.
